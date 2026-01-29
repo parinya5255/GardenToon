@@ -1,6 +1,6 @@
 // 1. ฐานข้อมูลการ์ตูน (ห้ามลบ)
 const comicsData = {
-    "Dressed as the sister of the vest boss": { type: "Manhua", chapters: 15, img: "picture/n1.png" },
+    "Dressed as the sister of the vest boss": { type: "Manhua", chapters: 15, img: "n1.png" },
     "My ex-girlfriend became my boss": { type: "Manhua", chapters: 12, img: "picture/10.jpg" },
     "hypothermia": { type: "Manhua", chapters: 12, img: "picture/y3.png" },
     "Beneath the Lady’s Mask": { type: "Manhua", chapters: 300, img: "picture/a3.jpg" },
@@ -219,4 +219,5 @@ function handleLogout() {
     // document.getElementById('display-username').innerText = "GardenToon_User"; 
     alert('Logged Out!');
     showPage('login');
+
 }
